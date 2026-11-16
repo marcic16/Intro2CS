@@ -1,3 +1,4 @@
+# First task
 plan = ["shopping", "walking", "studying", "library", "dinner"]
 print(plan[0])
 print(plan[-1])
@@ -23,3 +24,18 @@ new_city = [town, country, latitude, longitude]
 new_city = tuple(new_city)
 print(city)
 
+# Third task
+mine = {
+    "pizza", "sushi", "tacos", "pierogi",
+       "pasta"}
+friend = {
+    "pizza", "tacos", "ramen", "salad", "burgers"
+    }
+all_food = mine | friend
+print(all_food)
+samefood = mine & friend
+print(samefood)
+differentfoods = mine ^ friend
+print(differentfoods)
+myfoods = mine - friend
+print(myfoods)
