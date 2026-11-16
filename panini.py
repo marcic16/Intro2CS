@@ -19,10 +19,10 @@ print(city[1], city[-1])
 print(type(city))
 town,country,latitude,longitude = city
 print( town, country)
-country = "germany"
-new_city = [town, country, latitude, longitude]
-new_city = tuple(new_city)
-print(city)
+city_list = list(city)
+city_list[1] = "germany"
+city_update = tuple(city_list)
+print(city_update)
 
 # Third task
 mine = {
@@ -39,3 +39,23 @@ differentfoods = mine ^ friend
 print(differentfoods)
 myfoods = mine - friend
 print(myfoods)
+
+# Fourth task
+words = {
+    "hat":"gorro", "fire":"fuego", "water":"agua", "air":"aire"
+}
+print(words["hat"])
+print(len(words))
+
+words["earth"] = "tierra"
+words["hat"] = "gorra"
+print(words)
+
+words.update({
+    "river":"rio", "hill":"lomo"
+})
+print(words)
+
+print(list(words.keys()))
+print(list(words.values()))
+print(list(words.items()))
