@@ -48,11 +48,12 @@ for word in words:
     elif word[-1] == "y" and word[-2] not in "aeiou":
         plural = word[:-1] + "ies"
 
-    else plural = word + "s":
-:
+    else:
+        plural = word + "s"
+
         
     vowel = 0
     for letter in word:
         if letter in "aeiou":
-        vowel = vowel +1
+            vowel = vowel +1
     print(word, plural, vowel)
