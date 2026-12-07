@@ -41,22 +41,18 @@ irregulars = {"fox": "foxen", "child": "children", "goose": "geese", "man": "men
 for word in words:
     if word in irregulars:
         plural = irregulars[word]
-        print(irregulars[word])
 
     elif word[-1] == "x" or word[-1]== "z" or word[-1] == "s":
         plural = word + "es"
-        print(word + "es")
 
     elif word[-1] == "y" and word[-2] not in "aeiou":
         plural = word[:-1] + "ies"
-        print(word[:-1] + "ies")
 
-    else:
-        print(word + "s")
-
-    
-vowel = 0
-for letter in word:
-    if letter in word == "aeiou":
+    else plural = word + "s":
+:
+        
+    vowel = 0
+    for letter in word:
+        if letter in "aeiou":
         vowel = vowel +1
-print(word, plural, vowel)
+    print(word, plural, vowel)
