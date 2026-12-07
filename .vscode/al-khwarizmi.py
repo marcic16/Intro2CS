@@ -23,7 +23,7 @@ for price in prices:
     print(prices)
 
 print("total",total)
-print("average", mean(prices))
+print("average", sum(prices) / len(prices))
 
 
 # for in and when statements
@@ -39,20 +39,21 @@ words = ["bus", "box", "city", "day", "cat", "buzz", "child", "mouse"]
 irregulars = {"fox": "foxen", "child": "children", "goose": "geese", "man": "men", "woman": "women", "mouse": "mice"}
 
 for word in words:
-   if word in dict:
-        print(dict[word])
+    if word in irregulars:
+        print(irregulars[word])
 
-    elif word[-1] == "x" or word[-1]== "z" :
+    elif word[-1] == "x" or word[-1]== "z" or word[-1] == "s":
         print(word + "es")
 
     elif word[-1] == "y" and word[-2] not in "aeiou":
-    print(word[:-1] + "ies")
+        print(word[:-1] + "ies")
 
     else:
-    print(word + "s")
+        print(word + "s")
+
     
 vowel = 0
 for letter in word:
-    if letter == "a" or letter == "e" or letter == "i" or letter == "o" or letter == "u":
+    if letter in word == "aeiou":
         vowel = vowel +1
 print(word, vowel)
