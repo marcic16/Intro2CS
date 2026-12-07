@@ -1,0 +1,12 @@
+prices = [3, 4, 8, 22, 25, 30]
+total = 0
+count = 0
+for price in prices:
+  print(price)
+  if price > 10:
+     count = count+1
+  total = total + price
+print(total)
+average = total/ len(prices)
+print(average)
+print(count)
