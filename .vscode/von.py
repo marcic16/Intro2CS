@@ -19,10 +19,12 @@ def random_machine(x):
 print(random_machine(4444))
 
 # how to repeat various times
+# and now how to ask for initial variable
 
-x = 4444
+
 def random_machine2(x):
     return(((x*x)//100)%10000)
+x = int(input("Enter a four digit number"))
 for i in range(10):
     x = random_machine2(x)
     print((x))
