@@ -53,7 +53,7 @@ for word in words:
 
         
     vowel = 0
-    for letter in word:
+    for letter in plural:
         if letter in "aeiou":
             vowel = vowel +1
     print(word, plural, vowel)
