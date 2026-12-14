@@ -16,5 +16,14 @@ banner(" lets add")
 
 def random_machine(x):
     return (((x *x)//100)%10000)
-        print()
-random_machine(4444)
+print(random_machine(4444))
+
+# how to repeat various times
+
+x = 4444
+def random_machine2(x):
+    return(((x*x)//100)%10000)
+for i in range(10):
+    x = random_machine2(x)
+    print((x))
+
